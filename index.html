@@ -1,0 +1,186 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1, viewport-fit=cover">
+<meta name="theme-color" content="#3F0915">
+<meta name="robots" content="noindex">
+<title>Congratulations, Ednah!</title>
+<link rel="icon" href="data:image/svg+xml,%3Csvg xmlns='http://www.w3.org/2000/svg' viewBox='0 0 64 64'%3E%3Crect width='64' height='64' fill='%23650F20'/%3E%3Ctext x='32' y='46' font-size='42' font-family='Georgia' text-anchor='middle' fill='%23D6B779'%3EE%3C/text%3E%3C/svg%3E">
+<link rel="stylesheet" href="css/fonts.css">
+<link rel="stylesheet" href="css/style.css">
+<noscript><style>#stage-e,#stage-gift,#music,#progress,#top{display:none!important}#main{display:block!important}.reveal{opacity:1!important;transform:none!important}</style></noscript>
+</head>
+<body class="locked">
+
+<canvas id="particles" aria-hidden="true"></canvas>
+
+<!-- STAGE ONE -->
+<section id="stage-e" class="stage is-active" aria-label="Introduction">
+  <div class="frame" aria-hidden="true"><i></i><i></i><i></i><i></i></div>
+  <div class="e-wrap">
+    <div class="halo" aria-hidden="true"></div>
+    <span class="letter" data-l="E" aria-label="E, for Ednah">E</span>
+  </div>
+  <div class="rule" aria-hidden="true"><span></span></div>
+  <p class="intro-msg">A milestone worth celebrating.<br>A journey worth recognising.</p>
+  <button class="btn" id="enter">Enter the Celebration</button>
+</section>
+
+<!-- STAGE TWO -->
+<section id="stage-gift" class="stage" aria-labelledby="gift-title" hidden>
+  <h2 id="gift-title" class="script">Your Graduation Surprise</h2>
+  <p class="gift-sub">A little celebration of a big achievement.</p>
+  <button id="gift" aria-label="Unwrap your graduation gift">
+    <span class="gift-light" aria-hidden="true"></span>
+    <span class="box" aria-hidden="true">
+      <span class="base"><span class="inside"></span></span>
+      <span class="lid">
+        <span class="band v"></span><span class="band h"></span>
+        <svg class="bow" viewBox="0 0 400 400">
+          <defs>
+            <linearGradient id="satin" x1="0" y1="0" x2="1" y2="1">
+              <stop offset="0" stop-color="#3F0915"/><stop offset=".3" stop-color="#8c1c33"/><stop offset=".48" stop-color="#b8455c"/><stop offset=".66" stop-color="#650F20"/><stop offset="1" stop-color="#35070f"/>
+            </linearGradient>
+            <linearGradient id="satin2" x1="1" y1="0" x2="0" y2="1">
+              <stop offset="0" stop-color="#4b0b18"/><stop offset=".45" stop-color="#94233b"/><stop offset="1" stop-color="#3F0915"/>
+            </linearGradient>
+          </defs>
+          <g class="tail tail-l"><path fill="url(#satin2)" d="M190 205C165 245 135 290 82 322l22 4-4 24c55-30 95-85 118-137z"/></g>
+          <g class="tail tail-r"><path fill="url(#satin)" d="M210 205c22 45 55 92 108 119l-23 5 5 24c-57-27-99-81-120-136z"/></g>
+          <g class="loop loop-l"><path fill="url(#satin)" d="M200 200C150 130 70 105 52 145s10 105 40 102c40-4 75-30 108-47z"/><path fill="#2c050c" opacity=".75" d="M188 197c-40-35-95-55-108-30s2 58 17 58c25-1 56-18 91-28z"/></g>
+          <g class="loop loop-r"><path fill="url(#satin2)" d="M200 200c50-70 130-95 148-55s-10 105-40 102c-40-4-75-30-108-47z"/><path fill="#2c050c" opacity=".75" d="M212 197c40-35 95-55 108-30s-2 58-17 58c-25-1-56-18-91-28z"/></g>
+          <g class="knot"><rect x="174" y="176" width="52" height="48" rx="17" fill="url(#satin)"/><path d="M184 182c10 10 10 27 0 36M216 182c-10 10-10 27 0 36" stroke="#35070f" stroke-width="2" fill="none"/></g>
+        </svg>
+      </span>
+    </span>
+  </button>
+  <p class="hint" aria-hidden="true">Click to unwrap</p>
+</section>
+
+<div id="flash" aria-hidden="true"></div>
+
+<!-- STAGE THREE -->
+<main id="main" tabindex="-1" hidden>
+
+  <section class="hero" id="hero">
+    <div class="hero-bg" aria-hidden="true"><img data-stock="36993798" alt=""></div>
+    <div class="hero-text">
+      <h1><span class="script">Congratulations,</span> <span class="name">EDNAH!</span></h1>
+      <p>Today, we celebrate your achievement, the effort behind it and the determination that brought you this far.</p>
+      <p class="words"><span>Hard work.</span> <span>Dedication.</span> <span>Achievement.</span></p>
+      <a class="btn ghost" href="#message">Read your message</a>
+    </div>
+    <figure class="hero-photo">
+      <div class="arch"><img src="assets/images/ednah-1.jpg" alt="Ednah in her graduation cap and gown"></div>
+      <div class="hero-cap"><img data-stock="7944061" alt="Graduation cap and rolled diploma"></div>
+    </figure>
+  </section>
+
+  <section class="letter-sec" id="message">
+    <article class="paper reveal">
+      <i class="corner tl"></i><i class="corner tr"></i><i class="corner bl"></i><i class="corner br"></i>
+      <h2>A Few Words of Congratulations</h2>
+      <div class="letter-body">
+        <p class="salute">Ednah,</p>
+        <p>Congratulations on reaching this important milestone!</p>
+        <p>A graduation is more than the completion of an academic programme. It represents years of learning, discipline, challenges, growth and perseverance.</p>
+        <p>Every achievement has a journey behind it, and reaching this point is something worth being genuinely proud of.</p>
+        <p>I hope you take a moment to appreciate how far you have come and everything you have accomplished along the way.</p>
+        <p>May the knowledge and experience you have gained open doors to exciting opportunities. May you continue growing, discovering new possibilities and making meaningful contributions wherever life takes you.</p>
+        <p>Wishing you success in your future endeavours and many more achievements worth celebrating.</p>
+        <p class="salute">Congratulations once again, Graduate!</p>
+      </div>
+    </article>
+  </section>
+
+  <section class="gallery" id="pictures">
+    <h2 class="caps reveal">The Graduate in Pictures</h2>
+    <div class="shots">
+      <button class="shot s1 reveal" data-i="0" aria-label="Open photograph 1 of 3"><img src="assets/images/ednah-1.jpg" width="1600" height="1600" alt="Ednah smiling in her graduation cap and gown"></button>
+      <button class="shot s2 reveal" data-i="1" aria-label="Open photograph 2 of 3"><img src="assets/images/ednah-2.jpg" width="899" height="1599" alt="Ednah holding bouquets and wearing celebration garlands"></button>
+      <button class="shot s3 reveal" data-i="2" aria-label="Open photograph 3 of 3"><img src="assets/images/ednah-3.jpg" width="720" height="1280" alt="Ednah's Class of 2026 graduation stole"></button>
+    </div>
+  </section>
+
+  <section class="film" id="video">
+    <h2 class="caps reveal">A Moment to Remember</h2>
+    <p class="lead reveal">A glimpse of the person behind the achievement and a moment worth preserving.</p>
+    <div class="screen reveal">
+      <video id="vid" src="assets/video/ednah-video.mp4" poster="assets/video/poster.jpg" preload="metadata" playsinline></video>
+      <button id="bigplay" aria-label="Play video"><svg viewBox="0 0 24 24"><path d="M8 5l12 7-12 7z"/></svg></button>
+    </div>
+  </section>
+
+  <section class="achieve" id="achievement">
+    <h2 class="caps reveal">The Result of Dedication</h2>
+    <div class="collage">
+      <figure class="c1 reveal"><img data-stock="8106624" alt="Graduates in gowns celebrating outdoors"></figure>
+      <figure class="c2 reveal"><img data-stock="7713436" alt="Graduation cap and diploma, close up"></figure>
+      <blockquote class="reveal">
+        <p>Behind every qualification are countless lessons, challenges overcome, new experiences and opportunities for growth.</p>
+        <p>This achievement represents an important chapter completed and an exciting new chapter waiting to unfold.</p>
+      </blockquote>
+      <figure class="c3 reveal"><img data-stock="7942503" alt="University graduation ceremony"></figure>
+      <figure class="c4 reveal"><img data-stock="7972735" alt="Graduates holding diplomas tied with ribbon"></figure>
+      <figure class="c5 reveal"><img data-stock="38846535" alt="Smiling graduates in caps and gowns"></figure>
+    </div>
+  </section>
+
+  <section class="ahead" id="ahead">
+    <h2 class="caps reveal">On to Greater Things!</h2>
+    <div class="ahead-grid">
+      <figure class="reveal"><img data-stock="5717304" alt="A professional at work in a modern office"></figure>
+      <figure class="reveal"><img data-stock="1181593" alt="A woman reading and studying"></figure>
+      <figure class="reveal"><img data-stock="1181571" alt="A woman working on a laptop in a library"></figure>
+    </div>
+    <div class="ahead-text reveal">
+      <p>May the next chapter bring exciting opportunities, meaningful experiences and room to explore your full potential.</p>
+      <p>May you continue learning, growing and discovering what you are capable of achieving.</p>
+      <p>Keep setting goals, pursuing opportunities and making yourself proud.</p>
+      <p class="script">The journey does not end here. There is so much more ahead!</p>
+    </div>
+  </section>
+
+  <section class="finale" id="finale">
+    <p class="again">And once again...</p>
+    <div class="finale-body">
+      <h2><span class="script">Congratulations,</span> <span class="name">EDNAH!</span></h2>
+      <div class="rule"><span></span></div>
+      <p>May this achievement be the beginning of many more milestones.</p>
+      <p>Wishing you success, happiness, new opportunities and great accomplishments in everything that lies ahead.</p>
+      <p>Enjoy your achievement. You've earned this celebration!</p>
+      <p class="sign">Best wishes,<br><span class="script">Joshua</span></p>
+      <button class="btn" id="replay">Replay the Celebration</button>
+    </div>
+  </section>
+</main>
+
+<div id="progress" aria-hidden="true"><i></i></div>
+<button id="top" aria-label="Back to top" hidden>&#8593;</button>
+
+<!-- Music -->
+<div id="music">
+  <div id="panel" hidden>
+    <button id="m-play">Pause</button>
+    <button id="m-mute" aria-pressed="false">Mute</button>
+    <label>Volume <input id="m-vol" type="range" min="0" max="1" step="0.05" value="0.55"></label>
+  </div>
+  <button id="m-toggle" aria-label="Play music" aria-expanded="false">
+    <span class="bars" aria-hidden="true"><i></i><i></i><i></i><i></i></span><span class="m-label">Play music</span>
+  </button>
+  <audio id="audio" src="assets/audio/background-music.mp3" loop preload="auto"></audio>
+</div>
+
+<dialog id="lightbox" aria-label="Photograph viewer">
+  <button class="lb-close" aria-label="Close">&#215;</button>
+  <button class="lb-prev" aria-label="Previous photograph">&#8249;</button>
+  <img id="lb-img" alt="">
+  <button class="lb-next" aria-label="Next photograph">&#8250;</button>
+  <p id="lb-count" aria-live="polite"></p>
+</dialog>
+
+<script src="js/vendor/confetti.js"></script>
+<script src="js/main.js"></script>
+</body>
+</html>
